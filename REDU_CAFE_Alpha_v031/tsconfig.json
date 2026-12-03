@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "none",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "outFile": "build/game.js",
+    "lib": [
+      "ES2020",
+      "DOM"
+    ],
+    "skipLibCheck": true
+  },
+  "files": [
+    "src/engine.ts",
+    "src/fx.ts",
+    "src/ui.ts"
+  ]
+}
